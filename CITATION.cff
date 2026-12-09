@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this in teaching, a paper or a report, please cite it as below."
+title: "awesome-quality-engineering"
+abstract: "Curated free resources for quality engineers: SPC, capability, MSA and metrology, FMEA, 8D, APQP/PPAP, ISO 9001, lean, GD&T, reliability, free software and code."
+type: software
+authors:
+  - family-names: Koryakin
+    given-names: Omar
+repository-code: "https://github.com/Omar-Koryakin/awesome-quality-engineering"
+url: "https://omar-koryakin.github.io"
+license: MIT
+date-released: "2026-12-09"
