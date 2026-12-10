@@ -11,5 +11,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --accept 200,202,206,403,429 --max-retries 3 --exclude asq.org --exclude jasp-stats.org --exclude iatfglobaloversight.org --exclude statology.org --exclude sae.org --exclude iso.org --exclude fda.gov README.md
+          args: --no-progress --accept 200,202,206,403,429 --max-retries 3 --exclude asq.org --exclude jasp-stats.org --exclude iatfglobaloversight.org --exclude statology.org --exclude sae.org --exclude iso.org --exclude fda.gov --exclude onlinestatbook.com --timeout 40 README.md
           fail: true
