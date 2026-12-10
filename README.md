@@ -97,6 +97,7 @@ I work as a quality manager in manufacturing. These are the references I actuall
 - [ASME Y14.5 Dimensioning and Tolerancing](https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing) - The US GD&T standard (paid).
 - [GD&T Basics](https://www.gdandtbasics.com/) - Free explanations of every symbol, with pictures.
 - [The Engineering ToolBox](https://www.engineeringtoolbox.com/) - Fits, material data, units and many other engineering tables.
+- [GD&T symbols quiz](https://omar-koryakin.github.io/tools/gdt-symbols-quiz.html) - 14 free questions on the symbols, feature control frames, datums and MMC, with explanations.
 
 ## Reliability
 
