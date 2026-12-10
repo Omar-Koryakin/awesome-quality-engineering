@@ -133,10 +133,13 @@ I work as a quality manager in manufacturing. These are the references I actuall
 
 ## Free calculators and templates
 
-These are mine: free, no sign-up, and they run in the browser.
+These are mine: free, no sign-up. The calculators run in the browser.
 
 - [Cpk calculator](https://omar-koryakin.github.io/tools/cpk-calculator.html), [Gage R&R calculator (ANOVA)](https://omar-koryakin.github.io/tools/gage-rr-calculator.html), [control chart (I-MR)](https://omar-koryakin.github.io/tools/control-chart-calculator.html), [FMEA RPN](https://omar-koryakin.github.io/tools/fmea-rpn-calculator.html), [Pareto chart maker](https://omar-koryakin.github.io/tools/pareto-chart-maker.html), [measurement uncertainty budget](https://omar-koryakin.github.io/tools/measurement-uncertainty-calculator.html), [tolerance stack-up](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html), [true position](https://omar-koryakin.github.io/tools/true-position-calculator.html), [OEE](https://omar-koryakin.github.io/tools/oee-calculator.html), [Six Sigma level](https://omar-koryakin.github.io/tools/sigma-level-calculator.html), [takt time](https://omar-koryakin.github.io/tools/takt-time-calculator.html), [rolled throughput yield](https://omar-koryakin.github.io/tools/rolled-throughput-yield-calculator.html), [thermal expansion](https://omar-koryakin.github.io/tools/thermal-expansion-calculator.html).
 - [Free Excel templates](https://omar-koryakin.github.io/templates.html) - PFMEA, Gage R&R, I-MR control chart, Cp/Cpk, Pareto and an 8D report with 5 Why. Plain formulas, no macros.
+- [qualitykit](https://pypi.org/project/qualitykit/) - `pip install qualitykit`: tested Python functions for Cpk, X-bar R/S, p/np/c/u charts, Western Electric rules, Gage R&R, uncertainty budgets and sampling plans. [Worked examples](https://omar-koryakin.github.io/cpk-in-python.html).
+- [Brightline dataset](https://www.kaggle.com/datasets/omarkoryakin/brightline-manufacturing-sales-and-quality-data) - Free CC BY manufacturing data (thickness checks, Gage R&R study, scrap, downtime, OEE) with ready Kaggle notebooks for SPC, Cpk and a p chart.
+- [n8n quality workflows](https://github.com/Omar-Koryakin/n8n-quality-workflows) - Free n8n automations: SPC alerts on Western Electric rules, customer complaint to 8D D2, email triage, with a local AI model.
 
 ## News and articles
 
