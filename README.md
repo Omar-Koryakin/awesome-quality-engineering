@@ -121,6 +121,7 @@ I work as a quality manager in manufacturing. These are the references I actuall
 - [FreeCAD](https://www.freecad.org/) - Free 3D CAD.
 - [GeoGebra](https://www.geogebra.org/) - Free maths and geometry tools.
 - [Suncal](https://github.com/sandialabs/suncal) - Sandia's open-source measurement uncertainty calculator.
+- [Calibration tracker](https://jarbaslabs.dev/calibration/) - Free, open-source ([MIT](https://github.com/jarbaslabs/calibration-tracker)) recalibration schedule in the browser: import an instrument list, see what is overdue or due soon, log As found/As left, print due-date stickers. No sign-up; data stays in your browser.
 
 ## Open-source code (Python and R)
 
